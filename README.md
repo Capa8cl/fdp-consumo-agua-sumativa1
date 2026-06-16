@@ -24,18 +24,15 @@
 ---
 
 ## 🛠️ Requisitos e Instalación
+* Tener instalado el **Java Development Kit (JDK) versión 11 o superior** (Desarrollado y testeado en JDK 26).
+* Un IDE compatible (como IntelliJ IDEA o NetBeans) o simplemente una terminal.
 
-1. Tener instalado el **Java Development Kit (JDK)** versión 8 o superior.
-2. Un IDE compatible (como **IntelliJ IDEA** o **NetBeans**).
-
-### Ejecución rápida
-Puedes compilar y ejecutar el programa desde la terminal con los siguientes comandos dentro de la carpeta del archivo:
+### 💻 Ejecución rápida desde la Terminal
+Al estar desarrollado para versiones modernas de Java, no necesitas compilar el archivo manualmente. Abre tu terminal en la carpeta donde se encuentra el archivo `ConsumoAgua.java` y ejecútalo con un solo comando:
 
 ```bash
-javac ConsumoAgua.java
-java consumoagua.ConsumoAgua
+java ConsumoAgua.java
 ```
-
 ---
 
 ## 📝 Ejemplo de Uso
